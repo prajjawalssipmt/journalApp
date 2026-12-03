@@ -1,0 +1,71 @@
+
+#spring.data.mongodb.uri=mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+#spring.data.mongodb.database=journaldb
+#spring.data.mongodb.auto-index-creation=true
+
+
+# precedence
+# CLI -> application.propertites -> appilcation.yml
+
+
+spring:
+  kafka:
+    bootstrap-servers: lkc-nv13qrd.ap-south-1.aws.public.confluent.cloud:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      consumer:
+        group-id: weekly-sentiment-group
+        key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+        value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+        properties:
+          spring:
+            json:
+              trusted:
+                packages: net.engineeringdigest.journalApp.model
+      properties:
+        security:
+          protocol: SASL_SSL
+        sasl:
+          mechanism: PLAIN
+          jaas:
+            config: org.apache.kafka.common.security.plain.PlainLoginModule required username='WBNE5TONMYAFVNDZ' password='cfltfaRHtSVlzrPrgrl7JwiGf3OO1kK8omQ3153WrDBaE9ys8Svn592MXllBRE/w';
+        session:
+          timeout:
+            ms: 45000
+
+
+  redis:
+    uri: redis://default:azmmgTYCRwjHLUzAuk5ws5WfLu8pJXcI@microvivid-needle-outshining-53994.db.redis.io:15804
+#    host: redis://default:azmmgTYCRwjHLUzAuk5ws5WfLu8pJXcI@microvivid-needle-outshining-53994.db.redis.io
+#    port: 15804
+#    password: azmmgTYCRwjHLUzAuk5ws5WfLu8pJXcI
+  data:
+    mongodb:
+      uri: mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+      database: journaldb
+      auto-index-creation: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: tanmayprajjawalgupta@gmail.com
+    password: bdpcyvndpszxckbn
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+
+server:
+  port: 8080
+  servlet:
+    context-path: /journal
+
+
+
+
+
+
+

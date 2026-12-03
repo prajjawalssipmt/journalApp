@@ -1,0 +1,49 @@
+
+#spring.data.mongodb.uri=mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+#spring.data.mongodb.database=journaldb
+#spring.data.mongodb.auto-index-creation=true
+
+#---------------------------------------------------------------------------------------------------------
+
+# precedence
+# CLI -> application.propertites -> appilcation.yml
+
+#---------------------------------------------------------------------------------------------------------
+
+# Start Before Profiles, we write below type configuration
+
+#spring:
+#  data:
+#    mongodb:
+#      uri: mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+#      database: journaldb
+#      auto-index-creation: true
+#
+#
+#server:
+#  port: 8080
+#  servlet:
+#    context-path: /journal
+
+# End Before Profiles, we write above type configuration
+
+#---------------------------------------------------------------------------------------------------------
+
+spring:
+  profiles:
+    active: dev
+
+# Start for logging
+
+#logging:
+#  level:
+#    net:
+#      engineeringdigest:
+#        journalApp: DEBUG
+
+# End of logging
+
+
+weather:
+  api:
+    key: f9b94209defe967fec062c86d918fcdc

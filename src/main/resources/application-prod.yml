@@ -1,0 +1,39 @@
+
+#spring.data.mongodb.uri=mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+#spring.data.mongodb.database=journaldb
+#spring.data.mongodb.auto-index-creation=true
+
+
+# precedence
+# CLI -> application.propertites -> appilcation.yml
+
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://pgupta140899_db_user:jqD0uX1gl6xjVbCo@cluster0.pxtjcnd.mongodb.net/
+      database: journaldb
+      auto-index-creation: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: tanmayprajjawalgupta@gmail.com
+    password: bdpcyvndpszxckbn
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /journal
+
+
+#  bdpc yvnd pszx ckbn
+
+
+
+
