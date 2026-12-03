@@ -15,13 +15,13 @@ public class EmailServiceTest {
     @Autowired
     private UserSchedular  userSchedular;
 
-//    @Test
-//    @Disabled
-//    void testSendEmail(String to, String subject, String body) {
-//        emailService.sendEmail("pgupta140899@gmail.com",
-//                "Testing Java mail sender",
-//                "Hii its me Prajjawal Gupta Journal App");
-//    }
+    @Test
+    @Disabled
+    void testSendEmail(String to, String subject, String body) {
+        emailService.sendEmail("pgupta140899@gmail.com",
+                "Testing Java mail sender",
+                "Hii its me Prajjawal Gupta Journal App");
+    }
 
 
     @Test
